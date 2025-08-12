@@ -1,0 +1,18 @@
+# 1️⃣ Git init (agar already initialized hai toh skip karega)
+git init
+
+# 2️⃣ GitHub repo link set karo
+git remote remove origin 2> /dev/null
+git remote add origin https://github.com/YuktiNandwana/SDE-SHEET_Leetcode.git
+
+# 3️⃣ Files add karo
+git add .
+
+# 4️⃣ Commit karo
+git commit -m "Initial commit"
+
+# 5️⃣ Branch ka naam main set karo
+git branch -M main
+
+# 6️⃣ Push karo
+git push -u origin main
